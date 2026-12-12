@@ -1,0 +1,52 @@
+{
+  "name": "clack-office",
+  "version": "0.1.0",
+  "description": "Describe your company in 3 folders. Get an AI office in Slack, powered by Claude Code.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "clack": "bin/clack.mjs",
+    "clack-office": "bin/clack.mjs"
+  },
+  "exports": {
+    ".": "./src/index.mjs",
+    "./scaffold": "./src/scaffold.mjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "template/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "leak-check": "node scripts/leak-check.mjs"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "slack",
+    "ai-agents",
+    "office",
+    "socket-mode"
+  ],
+  "dependencies": {
+    "@slack/socket-mode": "^2.0.0",
+    "@slack/web-api": "^7.0.0",
+    "yaml": "^2.5.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/peakspec/clack-office.git"
+  },
+  "homepage": "https://github.com/peakspec/clack-office#readme",
+  "bugs": {
+    "url": "https://github.com/peakspec/clack-office/issues"
+  }
+}

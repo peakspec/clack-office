@@ -1,0 +1,13 @@
+{
+  "name": "create-clack-office",
+  "version": "0.1.0",
+  "description": "Scaffold a CLACK project: describe your company in 3 folders, get an AI office in Slack.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "create-clack-office": "bin/create-clack-office.mjs" },
+  "files": ["bin/", "README.md", "LICENSE"],
+  "engines": { "node": ">=20" },
+  "keywords": ["claude", "claude-code", "slack", "ai-agents", "create"],
+  "repository": { "type": "git", "url": "git+https://github.com/peakspec/clack-office.git", "directory": "packages/create-clack-office" },
+  "dependencies": { "clack-office": "^0.1.0" }
+}
